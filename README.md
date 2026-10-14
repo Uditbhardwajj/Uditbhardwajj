@@ -12,7 +12,7 @@
     <tr>
       <td>
         <!-- LeetCode Score -->
-        <img src="https://leetcard.jacoblin.cool/Uditbhardwajj?theme=chartreuse&font=Abel" alt="LeetCode Score" width="660" height="auto" />
+        <img src="https://leetcard.jacoblin.cool/Uditbhardwajj?theme=chartreuse&font=Abel" alt="LeetCode Score" width="400" height="auto" />
       </td>
       <td>
       <!-- GitHub Graph -->
