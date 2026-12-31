@@ -167,11 +167,11 @@ A plant information platform designed to help users understand plant care, nutri
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" width="38" />
 </a>
 &nbsp;&nbsp;
-<a href="mailto:uditbhardwaj955@gmail.com">
+<a href="https://mail.google.com/mail/?view=cm&to=uditbhardwaj955@gmail.com" target="_blank">
 <img src="https://img.icons8.com/color/48/gmail-new.png" width="38" alt="Gmail" />
 </a>
 &nbsp;&nbsp;
-<a href="<a href="https://discord.com/users/1177954150458335246">
+<a href="https://discord.com/users/1177954150458335246" target="_blank">
 <img src="https://img.icons8.com/color/48/discord-logo.png" width="38" alt="Discord" />
 </a>
 <!-- <img src="https://img.icons8.com/color/48/discord-logo.png" width="38" alt="Discord" />
