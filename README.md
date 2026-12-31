@@ -159,7 +159,7 @@ A plant information platform designed to help users understand plant care, nutri
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" width="38" />
 </a>
 &nbsp;&nbsp;
-<a href="https://www.instagram.com/udit___bhardwaj/">
+<a href="https://www.instagram.com/uditbhardwajjj/">
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="38" />
 </a>
 &nbsp;&nbsp;
