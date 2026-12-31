@@ -1,112 +1,192 @@
-![](https://komarev.com/ghpvc/?username=Uditbhardwajj&color=brightgreen)
- <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
-  ## Hi there 👋
-
-<br>
-<p align="center">
-  <img src="https://media3.giphy.com/media/ln7z2eWriiQAllfVcn/200w.webp" width="100"><img src="https://i.giphy.com/media/LMt9638dO8dftAjtco/200.webp" width="100<img src="https://media.giphy.com/media/kdFc8fubgS31b8DsVu/giphy.gif" width="100"><img src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" width="100"><img src="https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif" width="100">
-  <br><br>
-  </div>
-
-  <table>
-    <tr>
-      <td>
-        <!-- LeetCode Score -->
-        <img src="https://leetcard.jacoblin.cool/Uditbhardwajj?theme=chartreuse&font=Abel" alt="LeetCode Score" width="400" height="auto" />
-      </td>
-      <td>
-      <!-- GitHub Graph -->
-         <img src="https://github-readme-activity-graph.vercel.app/graph?username=Uditbhardwajj&theme=tokyo-night&hide_border=true&bg_color=000000&color=00d9ff&line=00ff88&point=ffffff&area=true&area_color=1a1a1a" alt="Productive Time" width="750" />
-      </td>
-  
-  </table>
-
-  <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
-</p>
-
-<h1>I'm <a  href="https://www.linkedin.com/in/udit-bhardwaj-4ba61a336/?skipRedirect=true">Udit bhardwaj</a></h1>
 
 
+<div align="center">
 
-- 📚 Competitive Coder
-- ⚛️ I ❤️ Full Stack 
-- 👷🏽‍♂️Looking for Opportunities
-<h4> ‍ <h4/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:211832,50:654C91,100:BCA7E8&height=220&section=header&text=Udit%20Bhardwaj&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=BCA7E8&center=true&vCenter=true&width=600&lines=Building+for+the+web+%F0%9F%92%BB;Learning+%2C+Building+%26+Improving;DSA+%7C+Full+Stack+Development;Turning+ideas+into+projects" alt="Typing SVG" />
 
-<hr>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://x.com/Uditbhardwajj" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="https://x.com/Uditbhardwajj" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/udit-bhardwaj-4ba61a336?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/udit-bhardwaj-4ba61a336?utm_source=share_via&utm_content=profile&utm_medium=member_android" height="30" width="40" /></a>
-<a href="https://www.instagram.com/udit___bhardwaj/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/udit___bhardwaj/" height="30" width="40" /></a>
-<a href="https://leetcode.com/u/uditbhardwajj/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/uditbhardwajj/" height="30" width="40" /></a>
-</p>
-<hr>
+<br/>
 
+<img src="https://komarev.com/ghpvc/?username=Uditbhardwajj&color=8B5CF6&style=flat-square&label=PROFILE+VIEWS" />
 
- ###  Experiences
-
-🧑‍💻 Project-Based Experience
-- Developed a To-Do List Application using arrays with features like adding, displaying, and deleting tasks.
-- Built a BMI Calculator with user input handling and category classification logic.
-- Designed a Water Level Indicator using sensors and LEDs for real-time tank monitoring.
-
- ⚙️ Technical Experience
-- Applied Data Structures and Algorithms using C/C++ to solve logical and problem-solving tasks.
-- Worked with Python for programming.
-- Performed database operations using SQL.
-- Used Git and GitHub for version control and maintaining structured repositories.
-- Gained hands-on exposure to Linux environment and basic web development (HTML, CSS, JavaScript).
-
-📈 Continuous Learning
-- Actively exploring Artificial Intelligence and Data Science concepts through certifications and projects.
-- Regularly practicing coding and improving problem-solving skills.
-
-<h2 align="center">Github Statistics</h2>
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=Uditbhardwajj&show_icons=true&line_height=21&theme=gotham" alt="my github stats" width="480"/>&nbsp;<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uditbhardwajj&layout=compact&theme=gotham" alt="languages" height="165">
-</p>
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Uditbhardwajj&layout=compact&theme=gotham" alt="sxmeer-ahmed" /></p>
-<p align="center">
- <img width="600" height="50" src="https://thumbs.gfycat.com/SlightWeepyElephantseal-size_restricted.gif" width="300">
-</p>
-<hr>
-
-<h2 align="
-
-
-<h2 align="center">I code with</h2>
-<table>
-  <tbody>
-    <div align="center">
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/git.png" alt="Git" title="Git"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/github.png" alt="GitHub" title="GitHub"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/visual_studio_code.png" alt="Visual Studio Code" title="Visual Studio Code"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/eclipse.png" alt="eclipse" title="eclipse"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/html.png" alt="HTML" title="HTML"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/css.png" alt="CSS" title="CSS"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/bootstrap.png" alt="Bootstrap" title="Bootstrap"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/javascript.png" alt="JavaScript" title="JavaScript"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/java.png" alt="Java" title="Java"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c.png" alt="C" title="C"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c++.png" alt="C++" title="C++"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/python.png" alt="Python" title="Python"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/php.png" alt="php" title="php"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/php_(elephpant).png" alt="php (elephpant)" title="php (elephpant)"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mysql.png" alt="MySQL" title="MySQL"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/linux.png" alt="Linux" title="Linux"/></code>
 </div>
-    
-      
-  </tbody>
+
+---
+
+## 👋 About Me
+
+- 🎓 B.Tech student in **Artificial Intelligence & Data Science**
+- 💻 Aspiring **Full Stack Web Developer**
+- 🧩 Practicing Data Structures & Algorithms using C++
+- 🌱 Currently learning and building with modern web technologies
+- 🚀 Interested in internships, open source, and collaborative projects
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🎓 CampusHire</h3>
+
+<p align="center">
+<strong>College Placement & Internship Management System</strong>
+</p>
+
+A Java-based web application that connects students, recruiters, and the Training & Placement Office through one platform.
+
+**Key Features**
+- Student registration and academic profiles
+- Browse jobs and internship opportunities
+- Eligibility checking and applications
+- Recruiter job and internship postings
+- Role-based access for students, companies, and admins
+
+**Tech Stack**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JSP](https://img.shields.io/badge/JSP-6A1B9A?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+<p align="center">
+<a href="https://github.com/Uditbhardwajj/Campuse_hire_management">
+<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://campushire-fdo8.onrender.com">
+<img src="https://img.shields.io/badge/Live_Demo-654C91?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🌱 PlantIQ</h3>
+
+<p align="center">
+<strong>Smart Plant Information & Gardening Platform</strong>
+</p>
+
+A plant information platform designed to help users understand plant care, nutrition, and growing conditions.
+
+**Key Features**
+- Plant type and information details
+- Recommended nutrition, water, and sunlight
+- Weather conditions and plant-related facts
+- Educational blogs and videos
+- Information about nearby organic stores
+- Organic farming products and community experiences
+
+**Tech Stack**
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+
+<p align="center">
+<a href="https://github.com/Uditbhardwajj/PlantIQ">
+<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+</td>
+</tr>
 </table>
 
+---
 
-<img height="120" alt="Thanks for visiting me" width="100%" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" />
-<br />
+## 🛠️ Tech Stack
 
+<div align="center">
 
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,java,cpp,python,mysql,git,github,vscode&theme=dark&perline=7" />
 
+</div>
 
+---
+
+## 📊 GitHub & LeetCode Statistics
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Uditbhardwajj&show_icons=true&line_height=21&theme=gotham" alt="GitHub Stats" width="100%" />
+
+</td>
+<td width="50%" align="center">
+
+<img src="https://leetcard.jacoblin.cool/Uditbhardwajj?theme=chartreuse&font=Abel" alt="LeetCode Stats" width="100%" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uditbhardwajj&layout=compact&theme=gotham" alt="Top Languages" width="100%" />
+
+</td>
+<td width="50%" align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Uditbhardwajj&layout=compact&theme=gotham" alt="GitHub Streak" width="100%" />
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Uditbhardwajj">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" width="38" />
+</a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/udit-bhardwaj-4ba61a336/">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="38" />
+</a>
+&nbsp;&nbsp;
+<a href="https://x.com/Uditbhardwajj">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" width="38" />
+</a>
+&nbsp;&nbsp;
+<a href="https://www.instagram.com/udit___bhardwaj/">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="38" />
+</a>
+&nbsp;&nbsp;
+<a href="https://leetcode.com/u/uditbhardwajj/">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" width="38" />
+</a>
+&nbsp;&nbsp;
+<a href="mailto:uditbhardwaj955@gmail.com">
+<img src="https://img.icons8.com/color/48/gmail-new.png" width="38" alt="Gmail" />
+</a>
+&nbsp;&nbsp;
+<a href="YOUR_DISCORD_PROFILE_OR_SERVER_LINK">
+<img src="https://img.icons8.com/color/48/discord-logo.png" width="38" alt="Discord" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💜 Thanks for visiting!
+
+*Keep learning. Keep building. Keep growing.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:211832,50:654C91,100:BCA7E8&height=100&section=footer" width="100%" />
+
+</div>
+```
 
