@@ -116,7 +116,7 @@ A plant information platform designed to help users understand plant care, nutri
 <tr>
 <td width="50%" align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Uditbhardwajj&show_icons=true&line_height=21&theme=gotham" alt="GitHub Stats" width="100%" />
+<a href="https://www.githubstats.tech"><img alt="uditbhardwajj's GitHub Stats" src="https://www.githubstats.tech/api/card?username=uditbhardwajj&theme=bear&size=small&show_name=1&show_grade=0&show_stars=0&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1" /></a>
 
 </td>
 <td width="50%" align="center">
