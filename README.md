@@ -171,7 +171,9 @@ A plant information platform designed to help users understand plant care, nutri
 <img src="https://img.icons8.com/color/48/gmail-new.png" width="38" alt="Gmail" />
 </a>
 &nbsp;&nbsp;
-<a href="1177954150458335246">
+<a href="<a href="https://discord.com/users/1177954150458335246">
+<img src="https://img.icons8.com/color/48/discord-logo.png" width="38" alt="Discord" />
+</a>">
 <img src="https://img.icons8.com/color/48/discord-logo.png" width="38" alt="Discord" />
 </a>
 
