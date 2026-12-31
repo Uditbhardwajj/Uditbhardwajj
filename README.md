@@ -128,7 +128,7 @@ A plant information platform designed to help users understand plant care, nutri
 <tr>
 <td width="50%" align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uditbhardwajj&layout=compact&theme=gotham" alt="Top Languages" width="100%" />
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Uditbhardwajj&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
 </td>
 <td width="50%" align="center">
