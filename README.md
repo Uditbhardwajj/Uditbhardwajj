@@ -14,7 +14,7 @@
 
 ---
 
-## 👋 About Me
+## 👋 About Me   [🌐 Visit My Portfolio](https://uditbhardwajj.vercel.app/)
 
 - 🎓 B.Tech student in **Artificial Intelligence & Data Science**
 - 💻 Aspiring **Full Stack Web Developer**
